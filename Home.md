@@ -8,3 +8,4 @@
 * mosdns
 * 各种helloworld
 * vlmcsd
+* ddns-go
